@@ -4,7 +4,7 @@
 <div align="center">
 
 _Bad software is everywhere, and we're tired of it. Sentry is on a mission to help developers write better software faster, so we can get back to enjoying technology. If you want to join us
-[<kbd>**Check out our open positions**</kbd>](https://sentry.io/careers/)_.
+[<kbd>**Check out our open  positions**</kbd>](https://sentry.io/careers/)_.
 
 [![Discord](https://img.shields.io/discord/621778831602221064?logo=discord&labelColor=%20%235462eb&logoColor=%20%23f5f5f5&color=%20%235462eb)](https://discord.com/invite/Ww9hbqr)
 [![X Follow](https://img.shields.io/twitter/follow/sentry?label=sentry&style=social)](https://x.com/intent/follow?screen_name=sentry)
